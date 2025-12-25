@@ -11,7 +11,7 @@ jobs:
     runs-on: blacksmith
     steps:
       - name: Checkout source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Write sample Dockerfile
         run: |
@@ -35,7 +35,7 @@ jobs:
     runs-on: blacksmith
     steps:
       - name: Checkout source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Write sample Dockerfile
         run: |
@@ -58,7 +58,7 @@ jobs:
     runs-on: blacksmith-arm
     steps:
       - name: Checkout source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Write sample Dockerfile
         run: |
@@ -81,7 +81,7 @@ jobs:
     runs-on: blacksmith-arm
     steps:
       - name: Checkout source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Write sample Dockerfile
         run: |
